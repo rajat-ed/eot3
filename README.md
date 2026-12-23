@@ -14,7 +14,7 @@ It is a small static web app (HTML, CSS, JavaScript and a bundled copy of Three.
 
 ## Play
 
-- **Online:** open <https://rajat-ed.github.io/eot2/>.
+- **Online:** open <https://rajat-ed.github.io/eot3/>.
 - **Windows app:** run `EarthOverTime2-Setup.exe` (see the `windows/` folder).
 - **On your own computer:** the app uses JavaScript modules, which browsers will not load from a file opened by double-click. Serve the folder instead, for example with `python3 -m http.server` in the folder, then open `http://localhost:8000`.
   - Wikipedia pictures appear only when you are online.
